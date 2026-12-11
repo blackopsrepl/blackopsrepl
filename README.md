@@ -102,7 +102,7 @@ https://github.com/user-attachments/assets/e5e04965-84aa-445e-92be-8ee489f9dfcd
 ---
 
 ### Legacy projects
-- **[cronbar](https://github.com/blackopsrepl/cronbar)** — retired cron and anacron inspector for Waybar and QuickShell; archived read-only
+- **[cronbar](https://github.com/blackopsrepl/cronbar)** — retired cron and anacron inspector for Waybar and QuickShell
 - **[Sabbatic](https://github.com/blackopsrepl/sabbatic)** — Campfire-inspired collaboration space for bots and humans
 - **[zoyd](https://github.com/blackopsrepl/zoyd)** — portable autonomous-loop coding agent with memory
 - **[yuga-planner](https://github.com/blackopsrepl/yuga-planner)** — splits a SWE design document into subtasks, then schedules it around your existing calendar
