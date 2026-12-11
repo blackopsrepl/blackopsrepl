@@ -77,6 +77,7 @@ https://github.com/user-attachments/assets/e5e04965-84aa-445e-92be-8ee489f9dfcd
 - **[rs-ttt-rl](https://github.com/blackopsrepl/rs-ttt-rl)** — tic-tac-toe with reinforcement learning in Rust
 
 ### Gaming
+- **[Last Look](https://github.com/SolverForge/last-look)** — museum heist game with guards planned by SolverForge
 - **[aitdtnn-pc-overhaul](https://github.com/blackopsrepl/aitdtnn-pc-overhaul)** — independent preservation and compatibility overhaul for Alone in the Dark: The New Nightmare PC
 - **[grim-delver](https://github.com/blackopsrepl/grim-delver)** — compact top-down action RPG dungeon slice built with Godot 4.7 and Rust
 - **[Heimdall2Native](https://github.com/blackopsrepl/Heimdall2Native)** — native Windows modernization layer for Heimdall 2 (1994)
