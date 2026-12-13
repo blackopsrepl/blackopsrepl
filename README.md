@@ -41,7 +41,6 @@ Four ways to work with me: planning systems on SolverForge, advisory for any sof
 https://github.com/user-attachments/assets/e5e04965-84aa-445e-92be-8ee489f9dfcd
 
 ### AI agents and agent tooling
-- **[hermes-solverforge-workbench](https://github.com/blackopsrepl/hermes-solverforge-workbench)** — Hermes plugin to tune, solve and compare SolverForge models, stock or your own
 - **[hermes-solverforge-planner](https://github.com/blackopsrepl/hermes-solverforge-planner)** — smaller Hermes plugin that plans your week around your calendar
 - **[hermes-solverforge-routing](https://github.com/blackopsrepl/hermes-solverforge-routing)** — smaller Hermes plugin that plans multi-stop driving routes
 - **[lumen](https://github.com/blackopsrepl/lumen)** — single-binary session service: isolated Qt/Quickshell for agents, with a live, controllable viewer for humans
@@ -102,6 +101,7 @@ https://github.com/user-attachments/assets/e5e04965-84aa-445e-92be-8ee489f9dfcd
 ---
 
 ### Legacy projects
+- **[hermes-solverforge-workbench](https://github.com/blackopsrepl/hermes-solverforge-workbench)** — Hermes plugin to tune, solve and compare SolverForge models; superseded by [SolverForge Studio](https://github.com/SolverForge/solverforge-studio)
 - **[cronbar](https://github.com/blackopsrepl/cronbar)** — retired cron and anacron inspector for Waybar and QuickShell
 - **[Sabbatic](https://github.com/blackopsrepl/sabbatic)** — Campfire-inspired collaboration space for bots and humans
 - **[zoyd](https://github.com/blackopsrepl/zoyd)** — portable autonomous-loop coding agent with memory
