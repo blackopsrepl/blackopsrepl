@@ -33,6 +33,7 @@ Four ways to work with me: planning systems on SolverForge, advisory for any sof
 - **[solverforge-py](https://github.com/SolverForge/solverforge-py)** — full dynamic Python bindings for SolverForge
 - **[solverforge-bench](https://github.com/SolverForge/solverforge-bench)** — compare constraint solvers on public problem instances
 - **[solverforge-usecases](https://github.com/SolverForge/solverforge-usecases)** — end-to-end web applications that solve optimization problems with SolverForge
+- **[SolverForge Studio](https://github.com/SolverForge/solverforge-studio)** — desktop app for planning problems: solve a model, see what the plan costs and why, compare runs side by side
 
 ---
 
