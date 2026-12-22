@@ -33,7 +33,11 @@ Four ways to work with me: planning systems on SolverForge, advisory for any sof
 - **[solverforge-py](https://github.com/SolverForge/solverforge-py)** — full dynamic Python bindings for SolverForge
 - **[solverforge-bench](https://github.com/SolverForge/solverforge-bench)** — compare constraint solvers on public problem instances
 - **[solverforge-usecases](https://github.com/SolverForge/solverforge-usecases)** — end-to-end web applications that solve optimization problems with SolverForge
-- **[SolverForge Studio](https://github.com/SolverForge/solverforge-studio)** — desktop app for planning problems: solve a model, see what the plan costs and why, compare runs side by side
+- **[SolverForge Studio](https://github.com/SolverForge/solverforge-studio)** — domain-specific coding harness for planning problems: describe the problem, an agent writes the SolverForge model, and Studio builds it, runs it, draws the plans and checks them with HiGHS
+
+**SolverForge Studio in 3½ minutes:** a bakery's morning described in one paragraph, planned in a minute, and proven to be within 15% of the best possible plan.
+
+https://github.com/user-attachments/assets/c1982e57-0da4-426b-8352-4cf1a3e55867
 
 ---
 
